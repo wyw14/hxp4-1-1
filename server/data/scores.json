@@ -1,3 +1,14 @@
 {
-  "highScore": 0
+  "players": {
+    "小明": {
+      "highScore": 0,
+      "lastScore": 0,
+      "lastPlayed": "2026-06-16T18:40:59.554Z"
+    },
+    "小红": {
+      "highScore": 0,
+      "lastScore": 0,
+      "lastPlayed": "2026-06-16T18:45:26.239Z"
+    }
+  }
 }
